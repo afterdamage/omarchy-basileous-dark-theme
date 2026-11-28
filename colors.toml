@@ -1,9 +1,9 @@
 mode = "dark"
 
-# Basileous Dark: the Hemus palette, from VaskOS. stain is the background,
-# oxblood the selection; the accents keep their Hemus names in the comments,
-# and blood is the theme's own accent. Amethyst has no colour slot of its own
-# (the palette has seven named accents): it's the bright blue.
+# Basileous Dark: the Hemus palette. stain is the background, oxblood the
+# selection; the accents keep their Hemus names in the comments, and blood is
+# the theme's own accent. Amethyst has no colour slot of its own (the palette
+# has seven named accents): it's the bright blue.
 
 accent = "#ff4d6d"
 selection = "#3f1820"  # oxblood
