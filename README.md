@@ -1,6 +1,6 @@
 # Basileous Dark
 
-A dark theme for [Omarchy](https://omarchy.org/) built on the Hemus palette: a near-black stain with a red undertone, oxblood selection, warm off-white text and a blood-red accent. Basileous Dark is the default theme of [VaskOS](https://github.com/afterdamage/vaskos).
+A dark theme for [Omarchy](https://omarchy.org/) built on the Hemus palette: a near-black stain with a red undertone, oxblood selection, warm off-white text and a blood-red accent.
 
 ![Basileous Dark](preview.png)
 
